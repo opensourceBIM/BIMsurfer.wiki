@@ -1,6 +1,6 @@
 This version has a few specific requirements.
 
-#EcmaScript 6
+# EcmaScript 6
 
 * Modules
 * Classes
