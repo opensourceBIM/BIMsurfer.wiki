@@ -1,4 +1,4 @@
-Welcome to the BIMSurfer wiki!
+Welcome to the BIMSurfer V2.1 wiki!
 
 > These pages will be moved to the original BIMsurfer Repo eventually
 
