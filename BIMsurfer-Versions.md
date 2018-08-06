@@ -15,7 +15,8 @@ We'll just list the pros and cons, so you can decide for yourself.
 This is also the version used in BIMvie.ws at the moment.
 
 Pros:
-* Based on SceneJS, which has a SceneGraph which makes it easy and fast to for example change the visualization of things. * A bit like the previous point, it is also easy to hide/show objects
+* Based on SceneJS, which has a SceneGraph which makes it easy and fast to for example change the visualization of things.
+* A bit like the previous point, it is also easy to hide/show objects
 * Performance is OK as long as you don't try to load very big models
 
 Cons:
