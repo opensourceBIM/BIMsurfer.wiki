@@ -5,3 +5,5 @@ Welcome to the BIMSurfer wiki!
 Please have a look at the condensed description of the [design](https://github.com/TNOBIM/BIMSurfer/wiki/Design) first.
 
 Then, when you think this vision aligns with your project, have a look at the [requirements](https://github.com/TNOBIM/BIMSurfer/wiki/Requirements)
+
+Confused as to which version to use? https://github.com/TNOBIM/BIMSurfer/wiki/BIMsurfer-Versions
