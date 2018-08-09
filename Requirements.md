@@ -32,3 +32,7 @@ Features of WebGL 2 that are (extensively) used:
 # TextDecoder
 
 Used for decoding UTF-8. At time of writing (01-08-2018) this is supported by Chrome, Firefox, Opera and Safari. This class replaces a rather big chunk of code that was used in previous versions of BIMsurfer (https://github.com/opensourceBIM/BIMsurfer/blob/master/bimsurfer/lib/StringView.js).
+
+# BigInt
+
+Added to Google Chrome in version 67. We use it for Object IDs, which are 64 bit ints.
