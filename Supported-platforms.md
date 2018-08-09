@@ -1,0 +1,9 @@
+# Which browsers do you support?
+
+We only test in the latest stable release of Google Chrome, which is also the only version in which this viewer currently works.
+
+The only reason why Firefox is not working is because of the use of BigInt, so if you want to use Firefox, get rid of the few pieces of code that use BigInt.
+
+Safari is not supported because apple has stopped updating it for Windows, which would force us to buy expensive apple hardware to develope for Safari.
+
+No browser of Microsoft will ever be supported, given their history of knowingly crippling the web for about a decade.
