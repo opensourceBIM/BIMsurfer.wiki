@@ -36,3 +36,7 @@ Used for decoding UTF-8. At time of writing (01-08-2018) this is supported by Ch
 # BigInt
 
 Added to Google Chrome in version 67. We use it for Object IDs, which are 64 bit ints.
+
+# BIMserver JavaScript API
+
+This is another library from the OpenSource BIM initiative. It is used to connect to a BIMserver and provides a lot of methods to make this easier. You can either include it by copying the files to your own projects, or link to a remote version.
