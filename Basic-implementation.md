@@ -1,6 +1,6 @@
-This page does contain some pseudo code, it is based on [this](https://github.com/TNOBIM/BIMSurfer/blob/master/apps/minimal.js) example.
-
 Please read about the [requirements]() first.
+
+This page does contain some pseudo code, it is based on [this](https://github.com/TNOBIM/BIMSurfer/blob/master/apps/minimal.js) example. Please don't copy/paste from here and come complaining about syntax errors because you didn't fill in the username variable.
 
 # First
 
@@ -23,8 +23,8 @@ In most cases, your application probably already has done this, if it's doing ot
 
 ```javascript
 var api = new BimServerClient("[ADDRESS OF A BIMSERVER]");
-this.api.init(() => {
-  this.api.login([USERNAME], [PASSWORD], () => {
+api.init(() => {
+  api.login([USERNAME], [PASSWORD], () => {
     // So now authentication has succeeded, make sure that for a real implementation you also check for errors
     
   });
@@ -36,15 +36,17 @@ this.api.init(() => {
 ```javascript
 // Get the project details
 this.api.call("ServiceInterface", "getProjectByPoid", {
-	poid: this.demoSettings.poid
+	poid: [YOU NEED TO KNOW THE POID OF THE PROJECT TO LOAD]
 }, (project) => {
-	// Select what canvas to bind the viewer to
+	// Select what canvas to bind the viewer to, this canvas has to exist (add it to your html or create it dynamically)
 	var canvas = document.getElementById("glcanvas");
 					
 	// Create a new BimServerViewer
-	this.bimServerViewer = new BimServerViewer(this.api, this.demoSettings.viewerSettings, canvas, window.innerWidth, window.innerHeight);
+	var bimServerViewer = new BimServerViewer(api, settings, canvas, window.innerWidth, window.innerHeight);
 
 	// Load the model
 	this.bimServerViewer.loadModel(project);
 });
 ```
+
+If you do not want the viewer to be fullscreen, the last two arguments is what you change.
