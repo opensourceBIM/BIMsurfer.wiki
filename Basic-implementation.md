@@ -1,4 +1,4 @@
-Please read about the [requirements]() first.
+Please read about the [requirements](https://github.com/TNOBIM/BIMSurfer/wiki/Requirements) first.
 
 This page does contain some pseudo code, it is based on [this](https://github.com/TNOBIM/BIMSurfer/blob/master/apps/minimal.js) example. Please don't copy/paste from here and come complaining about syntax errors because you didn't fill in the username variable.
 
