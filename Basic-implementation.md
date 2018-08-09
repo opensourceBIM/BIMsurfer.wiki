@@ -21,7 +21,7 @@ BimServerClient is a generic client to communicate with BIMserver, BimServerView
 
 In most cases, your application probably already has done this, if it's doing other stuff with BIMserver.
 
-```
+```javascript
 var api = new BimServerClient("[ADDRESS OF A BIMSERVER]");
 this.api.init(() => {
   this.api.login([USERNAME], [PASSWORD], () => {
@@ -33,18 +33,18 @@ this.api.init(() => {
 
 # Load a model
 
-```
+```javascript
 // Get the project details
-				this.api.call("ServiceInterface", "getProjectByPoid", {
-					poid: this.demoSettings.poid
-				}, (project) => {
-					// Select what canvas to bind the viewer to
-					var canvas = document.getElementById("glcanvas");
+this.api.call("ServiceInterface", "getProjectByPoid", {
+	poid: this.demoSettings.poid
+}, (project) => {
+	// Select what canvas to bind the viewer to
+	var canvas = document.getElementById("glcanvas");
 					
-					// Create a new BimServerViewer
-					this.bimServerViewer = new BimServerViewer(this.api, this.demoSettings.viewerSettings, canvas, window.innerWidth, window.innerHeight);
+	// Create a new BimServerViewer
+	this.bimServerViewer = new BimServerViewer(this.api, this.demoSettings.viewerSettings, canvas, window.innerWidth, window.innerHeight);
 
-					// Load the model
-					this.bimServerViewer.loadModel(project);
-				});
+	// Load the model
+	this.bimServerViewer.loadModel(project);
+});
 ```
