@@ -6,4 +6,4 @@ Please have a look at the condensed description of the [design](https://github.c
 
 Then, when you think this vision aligns with your project, have a look at the [requirements](https://github.com/TNOBIM/BIMSurfer/wiki/Requirements)
 
-Confused as to which version to use? https://github.com/TNOBIM/BIMSurfer/wiki/BIMsurfer-Versions
+Confused as to which version to use? Have a look at the [versions](https://github.com/TNOBIM/BIMSurfer/wiki/BIMsurfer-Versions) page.
