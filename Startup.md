@@ -1,9 +1,9 @@
 BIMsurfer V2.1 Startup
 
-A lot of calls are done during setup, some of them are done in parallel to speedup things a bit.
+A lot of calls are done during setup, some of them are done in parallel to speed things up a bit.
 
 - A specific revision is loaded (this can be a revision containing many "sub revisions")
-- First a call is done to get a list of bounding boxes that lay far apart. For now the implementation sucks and also the results are not used, so can be ignored
+- First a call is done to get a list of bounding boxes that lay far apart. For now the implementation sucks and also the results are not used, so this can be ignored. The idea is that for models that have "identifiable" regions that are very far apart (usually modelling errors), the user can select 1 of those regions, so that the bounding box of the model actually makes sense.
 - The densityThreshold (D) is retrieved from the server. This is based on the roid, the amount of triangles we want in the default layer and which types to exclude (like opening elements)
 	- The threshold is a float, and basically points to a single object, or sometimes a few objects with the exact same density
 	- This also returns the amount of triangles below this threshold (TBT) and the amount of triangles above it (TAT)
