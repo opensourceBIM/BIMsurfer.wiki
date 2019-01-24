@@ -36,6 +36,7 @@ Used for decoding UTF-8. At time of writing (01-08-2018) this is supported by Ch
 # BigInt
 
 > Update: The requirement for BigInt has been removed for now
+
 Added to Google Chrome in version 67. We use it for Object IDs, which are 64 bit ints. This is underway in Firefox.
 
 # BIMserver JavaScript API
