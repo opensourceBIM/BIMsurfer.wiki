@@ -1,4 +1,6 @@
-BIMsurfer V2.1 Startup
+BIMsurfer 3 Startup
+
+> This part of the documentation is for developers of BIMsurfer 3, not for users
 
 A lot of calls are done during setup, some of them are done in parallel to speed things up a bit.
 
