@@ -11,15 +11,15 @@ Make sure your code is loaded as JavaScript Module. This means that the script t
 The following code assumes that the BIMserver JavaScript API has been installed on the localhost:8080 BIMserver. Obviously you can simply include the API modules in your own project as well.
 
 ```javascript
-import BimServerClient from "http://localhost:8080/apps/bimserverjavascriptapi/bimserverclient.js"
-import BimServerViewer from "../viewer/bimserverviewer.js"
+import {BimServerClient} from "path to /bimserverclient.js"
+import {BimServerViewer} from "path to /bimserverviewer.js"
 ```
 
 BimServerClient is a generic client to communicate with BIMserver, BimServerViewer is what we instantiate to get a viewer.
 
 # Connect to a BIMserver API and authenticate
 
-In most cases, your application probably already has done this, if it's doing other stuff with BIMserver.
+In most cases, your application probably already have done this, if it's doing other stuff with BIMserver.
 
 ```javascript
 var api = new BimServerClient("[ADDRESS OF A BIMSERVER]");
