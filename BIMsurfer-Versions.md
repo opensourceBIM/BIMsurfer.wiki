@@ -4,7 +4,8 @@
 * [?] BIMsurfer V1 was released, based on SceneJS, BIMsurfer was an application back then
 * [?] Version 1 was modified in order for it work as a component
 * [?] BIMsurfer V2 was released, the emphasis was now on it having an API. Built on XeoGL.
-* [2018] BIMsurfer V2.1 was released, this time built on WebGL2
+* [2018] Work started on BIMsurfer 3, this time built on WebGL2 without relying on a JS library for WebGL
+* [2019] First release (hopefully)
 
 # Which version to choose?
 
@@ -36,7 +37,7 @@ Cons:
 * It uses a lot of (CPU) memory
 * It is less dynamic than BIMsurfer V1 since there is no scenegraph
 
-## BIMsurfer V2.1
+## BIMsurfer 3
 
 Pros:
 * It is the fastest viewer, both in loading and in rendering
@@ -45,5 +46,5 @@ Pros:
 * A lot of emphasis has been put on being able to load any model(set)
 
 Cons:
-* Since it is based on WebGL2, it currently (2018) does not work on most phones/tablets
+* Since it is based on WebGL2, it currently (2019) does not work on most phones/tablets
 * It is the least dynamic implementation. You are basically limited to simply loading complete models from a BIMserver.
