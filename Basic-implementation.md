@@ -2,7 +2,7 @@ Please read about the [requirements](https://github.com/TNOBIM/BIMSurfer/wiki/Re
 
 This page does contain some pseudo code, it is based on [this](https://github.com/TNOBIM/BIMSurfer/blob/master/apps/minimal.js) example. Please don't copy/paste from here and come complaining about syntax errors because you didn't fill in the username variable.
 
-# Load you code as a JavaScript Module
+# Load your code as a JavaScript Module
 
 Make sure your code is loaded as JavaScript Module. This means that the script tag should have a type="module".
 
